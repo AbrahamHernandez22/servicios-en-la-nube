@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sitio Web - Proyecto Final</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #fff;
+    }
+
+    .container {
+      background-color: rgba(0, 0, 0, 0.6);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.7);
+      border-bottom: 2px solid #ffcc00;
+    }
+
+    header img {
+      height: 60px;
+      margin-right: 20px;
+    }
+
+    header h1 {
+      font-size: 1.8em;
+      color: #ffcc00;
+    }
+
+    main {
+      text-align: center;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    main a {
+      color: #ffcc00;
+      text-decoration: none;
+      font-size: 1.3em;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    main a:hover {
+      background: #ffcc00;
+      color: #000;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.8);
+      font-size: 0.95em;
+      border-top: 1px solid #ffcc00;
+    }
+
+    footer span {
+      display: block;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <!-- HEADER -->
+    <header>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="Logo del sitio">
+      <h1>Mi Sitio Web - Proyecto Final</h1>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+      <h2>Video de Streaming</h2>
+      <p>Haz clic en el siguiente enlace para ver el video:</p>
+      <a href="https://www.youtube.com/watch?v=vDBK8yN2lrU&list=RDvDBK8yN2lrU&start_radio=1" target="_blank">
+        Ver video en YouTube
+      </a>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <strong>Curso:</strong> Conceptualización de servicios en la nube<br>
+      <span><strong>Nombre:</strong> Abraham Ricardo Hernandez Carrillo</span>
+      <span><strong>Código:</strong> 224791254</span>
+      <span><strong>Correo:</strong> aerojanker@hotmail.com</span>
+    </footer>
+  </div>
+</body>
+
+</html>
